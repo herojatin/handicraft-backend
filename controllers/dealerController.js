@@ -65,7 +65,7 @@ export const registerDealer = async (req, res) => {
     });
 
     // Send Email to Admin
-    await sendAdminNotification(dealer);
+   // await sendAdminNotification(dealer);
 
     return res.status(201).json({
       success: true,

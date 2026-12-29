@@ -49,3 +49,6 @@ Thumbs.db
 # Optional: debug files
 .npm
 .eslintcache
+
+#scripts
+.scripts/

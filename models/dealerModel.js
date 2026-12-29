@@ -41,14 +41,12 @@ const dealerSchema = new mongoose.Schema(
     },
 
     state: {
-      type: String,
-      required: true,
+      type: String, 
       trim: true,
     },
 
     city: {
       type: String,
-      required: true,
       trim: true,
     },
 
